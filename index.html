@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Niranjan B — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">NB</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="mailto:niranjanbharathi054@gmail.com" class="nav-cta">Hire Me</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">NIRANJAN</div>
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title">
+        <span class="line">Full-Stack</span>
+        <span class="line italic">Developer &</span>
+        <span class="line">Tech Creator</span>
+      </h1>
+      <p class="hero-desc">
+        B.Tech IT student crafting intelligent software — from React dashboards to deep learning models. Based in Tamil Nadu, India.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-aside">
+      <div class="hero-card">
+        <div class="card-label">CGPA</div>
+        <div class="card-value">8.3</div>
+        <div class="card-sub">Till 7th Sem</div>
+      </div>
+      <div class="hero-card">
+        <div class="card-label">Batch</div>
+        <div class="card-value">'26</div>
+        <div class="card-sub">SKP Engineering</div>
+      </div>
+      <div class="hero-card wide">
+        <div class="card-label">Stack</div>
+        <div class="stack-tags">
+          <span>React</span><span>Python</span><span>Node.js</span><span>MongoDB</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="about-lead">
+          I'm Niranjan — a final-year IT student who bridges the gap between <em>elegant interfaces</em> and <em>intelligent backends</em>.
+        </p>
+        <p>
+          From building real-time IoT dashboards at Strydo Technologies to training CNNs for medical diagnostics — I bring a full-spectrum approach to software development. I also run a YouTube channel dedicated to PC hardware and DaVinci Resolve workflows.
+        </p>
+        <p>
+          Comfortable with Linux servers, Docker deployments, and US night-shift remote environments. Actively seeking to drive innovative engineering at my next role.
+        </p>
+      </div>
+      <div class="about-facts">
+        <div class="fact">
+          <div class="fact-icon">📍</div>
+          <div>
+            <div class="fact-label">Location</div>
+            <div class="fact-val">Dharmapuri, Tamil Nadu</div>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="fact-icon">🎓</div>
+          <div>
+            <div class="fact-label">Education</div>
+            <div class="fact-val">B.Tech IT — SKP Engineering College</div>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="fact-icon">🌐</div>
+          <div>
+            <div class="fact-label">Languages</div>
+            <div class="fact-val">Tamil (Native) · English (Proficient)</div>
+          </div>
+        </div>
+        <div class="fact">
+          <div class="fact-icon">🎬</div>
+          <div>
+            <div class="fact-label">Creator</div>
+            <div class="fact-val">YouTube — Tech & Hardware</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2>Experience</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-left">
+          <div class="timeline-date">Aug — Sep 2025</div>
+          <div class="timeline-company">Strydo Technologies</div>
+          <div class="timeline-loc">Vellore, India</div>
+        </div>
+        <div class="timeline-connector">
+          <div class="tl-dot"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="timeline-right">
+          <h3>Project Intern</h3>
+          <ul>
+            <li>Developed a responsive React.js dashboard for real-time IoT sensor monitoring in a Smart Water system.</li>
+            <li>Collaborated on backend data integration to ensure seamless, low-latency hardware-to-web data flow.</li>
+            <li>Contributed to AI model development via data annotation and algorithm training for automated analysis.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-reveal>
+        <div class="timeline-left">
+          <div class="timeline-date">Ongoing</div>
+          <div class="timeline-company">YouTube</div>
+          <div class="timeline-loc">Remote</div>
+        </div>
+        <div class="timeline-connector">
+          <div class="tl-dot"></div>
+          <div class="tl-line"></div>
+        </div>
+        <div class="timeline-right">
+          <h3>Personal Tech Creator & Hardware Lead</h3>
+          <ul>
+            <li>Manage full lifecycle of technical content — PC hardware reviews and performance tutorials.</li>
+            <li>Build and maintain dedicated editing workstations with professional-grade color correction.</li>
+            <li>Research and communicate complex Windows configurations for optimizing low-end hardware.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2>Projects</h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card featured" data-reveal>
+        <div class="project-num">01</div>
+        <div class="project-badge">Featured</div>
+        <h3>Diabetic Retinal Blindness Detection</h3>
+        <p>Deep learning diagnostic tool using CNN and Python to automate retinal disease detection with high accuracy. Optimized hardware configurations for intensive ML training cycles.</p>
+        <div class="project-tags">
+          <span>Python</span><span>CNN</span><span>Deep Learning</span><span>Medical AI</span>
+        </div>
+        <div class="project-arrow">→</div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-num">02</div>
+        <h3>Smart Water Monitoring System</h3>
+        <p>End-to-end IoT platform tracking real-time water quality and consumption. React.js dashboard with RESTful APIs, SQL/MongoDB backend, and automated threshold alerts.</p>
+        <div class="project-tags">
+          <span>React.js</span><span>IoT</span><span>REST API</span><span>MongoDB</span>
+        </div>
+        <div class="project-arrow">→</div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-num">03</div>
+        <h3>BMI Calculator with Voice UI</h3>
+        <p>Interactive BMI calculator enhanced with voice assistance for an engaging and accessible health experience.</p>
+        <div class="project-tags">
+          <span>JavaScript</span><span>Web Speech API</span><span>HTML/CSS</span>
+        </div>
+        <div class="project-arrow">→</div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-num">04</div>
+        <h3>Voter Registry Data Audit</h3>
+        <p>Automated duplicate identification across a 42-page voter registry using OCR and complex spreadsheet logic — demonstrating precision data integrity management at scale.</p>
+        <div class="project-tags">
+          <span>OCR</span><span>Data Analysis</span><span>Automation</span>
+        </div>
+        <div class="project-arrow">→</div>
+      </div>
+
+      <div class="project-card" data-reveal>
+        <div class="project-num">05</div>
+        <h3>Audio Hardware Engineering</h3>
+        <p>Upgraded and modified home theater amplifier systems through hands-on circuit analysis and IC component sourcing (TDA2050).</p>
+        <div class="project-tags">
+          <span>Electronics</span><span>Circuit Design</span><span>Soldering</span>
+        </div>
+        <div class="project-arrow">→</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-layout">
+      <div class="skill-group" data-reveal>
+        <div class="skill-group-title">Frontend</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">React.js</span><div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">HTML5 / CSS3</span><div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">JavaScript</span><div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-reveal>
+        <div class="skill-group-title">Backend</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Node.js</span><div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">C</span><div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-reveal>
+        <div class="skill-group-title">Database & Infra</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">SQL</span><div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">MongoDB</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Linux / Docker</span><div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group" data-reveal>
+        <div class="skill-group-title">Tools & Media</div>
+        <div class="skill-items">
+          <div class="skill-item"><span class="skill-name">Git / GitHub</span><div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">DaVinci Resolve</span><div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Jupyter Notebook</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certificates -->
+    <div class="certs" data-reveal>
+      <div class="certs-title">Certifications</div>
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-icon">🏅</div>
+          <div class="cert-body">
+            <div class="cert-name">Naan Mudhalvan</div>
+            <div class="cert-detail">Data Analyst · Cloud Engineer · Microsoft Essentials</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🎓</div>
+          <div class="cert-body">
+            <div class="cert-name">Skill India</div>
+            <div class="cert-detail">Animation 3D Associate</div>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🌐</div>
+          <div class="cert-body">
+            <div class="cert-name">ICTACA'26</div>
+            <div class="cert-detail">International Conference Participant</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2>Contact</h2>
+    </div>
+    <div class="contact-inner">
+      <div class="contact-heading">
+        <span>Let's build</span>
+        <span class="italic">something</span>
+        <span>great.</span>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:niranjanbharathi054@gmail.com" class="contact-link">
+          <span class="cl-label">Email</span>
+          <span class="cl-val">niranjanbharathi054@gmail.com</span>
+          <span class="cl-arrow">↗</span>
+        </a>
+        <a href="tel:+919965695939" class="contact-link">
+          <span class="cl-label">Phone</span>
+          <span class="cl-val">+91 9965695939</span>
+          <span class="cl-arrow">↗</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="contact-link">
+          <span class="cl-label">LinkedIn</span>
+          <span class="cl-val">linkedin.com/in/niranjan</span>
+          <span class="cl-arrow">↗</span>
+        </a>
+        <a href="https://github.com" target="_blank" class="contact-link">
+          <span class="cl-label">GitHub</span>
+          <span class="cl-val">github.com/niranjan</span>
+          <span class="cl-arrow">↗</span>
+        </a>
+        <a href="https://youtube.com/@NINJASTARFF" target="_blank" class="contact-link">
+          <span class="cl-label">YouTube</span>
+          <span class="cl-val">@NINJASTARFF</span>
+          <span class="cl-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-left">© 2026 Niranjan B — All rights reserved.</div>
+    <div class="footer-right">Designed & Coded with passion.</div>
+  </footer>
+
+  <script>
+    // Custom cursor
+    const cursor = document.getElementById('cursor');
+    const follower = document.getElementById('cursorFollower');
+    let mx = 0, my = 0, fx = 0, fy = 0;
+    document.addEventListener('mousemove', e => {
+      mx = e.clientX; my = e.clientY;
+      cursor.style.transform = `translate(${mx}px,${my}px)`;
+    });
+    function animateFollower() {
+      fx += (mx - fx) * 0.1;
+      fy += (my - fy) * 0.1;
+      follower.style.transform = `translate(${fx}px,${fy}px)`;
+      requestAnimationFrame(animateFollower);
+    }
+    animateFollower();
+
+    document.querySelectorAll('a, button').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        cursor.classList.add('hover');
+        follower.classList.add('hover');
+      });
+      el.addEventListener('mouseleave', () => {
+        cursor.classList.remove('hover');
+        follower.classList.remove('hover');
+      });
+    });
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('[data-reveal]');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('revealed');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+
+    // Skill bar animation
+    const skillBars = document.querySelectorAll('.skill-fill');
+    const barObserver = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.width = e.target.style.getPropertyValue('--w');
+          barObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    skillBars.forEach(b => barObserver.observe(b));
+
+    // Nav scroll style
+    window.addEventListener('scroll', () => {
+      document.querySelector('.nav').classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
